@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Code Exchange - Home</title>
+
+    <link rel="stylesheet" href="/assets/css/main.css" />
+    <link rel="stylesheet" href="/assets/css/index.css" />
+    <link rel="stylesheet" href="/assets/css/question.css" />
+    
+</head>
+
+<body>
+    <nav class="navbar"></nav>
+
+    <main class="main-content" id="home-view">
+        <h1>Welkom bij Code Exchange!</h1>
+
+        <section id="search-view">
+            <form class="search-form">
+                <input type="text" class="search-input" placeholder="Zoek naar vragen">
+                <i class="bx bx-search"></i>
+                <div class="search-results">
+                    <!-- SearchController handles this -->
+                </div>
+            </form>
+
+            <form class="question-filter-settings">
+                <div class="filter-container">
+                    <label for="show-answered">Toon alleen vragen zonder antwoord</label>
+                    <input type="checkbox" id="show-answered" />
+                </div>
+
+                <div class="filter-container">
+                    <label for="experience-range">Ervaringsjaren: <span id="experience-value">0+</span></label>
+                    <input type="range" id="experience-range" min="0" max="10" value="0" />
+                </div>
+            </form>
+        </section>
+
+        <div class="question-list" id="my-questions">
+            <h2>Mijn vragen</h2>
+            <p id="loading">Laden...</p>
+            <div id="question-container">
+                <!-- QuestionController handles this -->
+            </div>
+        </div>
+
+        <div class="question-list" id="recent-questions">
+            <h2>Recente vragen</h2>
+            <p id="loading">Laden...</p>
+            <div id="question-container">
+                <!-- QuestionController handles this -->
+            </div>
+        </div>
+    </main>
+
+    <script src="/src/views/index.ts" type="module"></script>
+</body>
+
+</html>

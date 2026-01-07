@@ -1,0 +1,342 @@
+.main-content {
+    display: flex;
+    justify-content: center;
+}
+#ProfileContainer {
+    border-radius: 20px;
+    background-color: #005792;
+    padding: 20px;
+    width: 100%;
+}
+#innerElement {
+    /* background-color: #e7e7e7; */
+    border-radius: 20px 20px 0px 0px;
+    padding: 20px;
+    display: flex;
+    margin: 0;
+    background: 
+    linear-gradient(to top, rgba(255, 255, 255, 0.699) 50%, transparent 50%);
+    background-color: #ffffff;
+    /* url("/assets/img/test.jpg"); */
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+#bar {
+height: 50px;
+background-color: #ffffff;
+}
+#nameEmailContainer {
+    display: flex;
+    flex-direction: column;
+    align-self: flex-end;
+}
+p {
+    margin: 0;
+    /* background-color: #ffffff; */
+}
+#titleQuestion {
+    background-color: #ffffff;
+    font-size: larger;
+    font-weight: bold;
+    padding: 5px;
+}
+#noQuestions {
+    
+    font-size: larger;
+    font-weight: bold;
+    padding: 5px;
+}
+#dateQuestion {
+    background-color: #ffffff;
+    padding: 5px;
+}
+#userName {
+    font-size: xx-large;
+}
+.barButton {
+    height: 100%;
+    width: auto;
+    background: transparent;
+    border: none;
+    font-size: large;
+}
+.barButton:hover {
+    background-color: rgb(78, 78, 78);
+    color: #ffffff;
+}
+#mainInfoContainer {
+    margin-top: 20px;
+    margin-right: 10px;
+    background: white;
+    border-radius: 20px;
+    width: 50%;
+    height: 30rem;
+    overflow-y: scroll;
+}
+#innerMainInfo {
+    margin: 10px;
+    height: 95%;
+    display: flex;
+    flex-direction: column;
+}
+#questionInfoContainer {
+    margin-top: 20px;
+    margin-left: 10px;
+    background: white;
+    border-radius: 20px;
+    width: 50%;
+    height: 30rem;
+    overflow-y: scroll;
+}
+#editContainer {
+    margin-top: 20px;
+    background: white;
+    border-radius: 20px;
+    width: 100%;
+    height: 30rem; 
+}
+#wrapper {
+    display: flex;
+}
+
+#questionContainer {
+    background-color: #005792;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+#messageQuestion {
+    background-color: #ffffff;
+    padding: 5px;
+}
+#changePfp {
+    height: 30rem;
+    width: 30rem;
+    background-color: #005792;
+    position: fixed;
+    display: none;
+    z-index: 2;
+}
+#changePfp.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+#overlay {
+    display: none;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+}
+#overlay.active {
+    display: block;
+}
+#imageInput {
+    width: 70%;
+    height: 45px;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgb(0, 0, 0, .1);
+    background-color: var(--accent-color);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+#imageInput:hover {
+    background-color: var(--secondary-color);
+}
+
+#dropDownButton {
+    background-color: var(--accent-color);
+    color: white;
+    padding: 16px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+}
+
+#dropDownButton {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+}
+#dropDownExpertices {
+    display: none;
+    position: absolute;
+    background-color: #f1f1f1;
+    max-height: 10rem;
+    overflow-y: auto;
+    width: auto;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+#dropDownExpertice:hover #dropDownExpertices{
+    display: block;
+}
+#dropDownExpertices p {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+#dropDownExpertices p:hover {
+    background-color: #ddd;
+}
+#experticeDivContainer {
+    display: flex;
+}
+#subtitle {
+    font-size: larger;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+#subtitleAlt {
+    font-size: larger;
+    font-weight: bold;
+    margin: 5px;
+    margin-top: 25%;
+    transform: translateY(-100%);
+    color: #ffffff;
+}
+
+#removeButton {
+    width: auto;
+    height: auto;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgb(0, 0, 0, .1);
+    background-color: var(--accent-color);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+#removeButton:hover {
+    background-color: var(--secondary-color);
+}
+#experticeDivContainer {
+    width: 60%;
+    margin: 5px;
+    padding: 5px;
+    border-radius: 3px;
+    box-shadow: 0 0 10px rgb(0, 0, 0, .2);
+    justify-content: space-between;
+    
+}
+
+#deleteUserButton {
+    width: 100%;
+    height: 45px;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgb(0, 0, 0, .1);
+    background-color: var(--accent-color);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+#deleteUserButton:hover {
+    background-color: var(--secondary-color);
+}
+#yearsExperienceButton {
+    width: auto;
+    height: auto;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgb(0, 0, 0, .1);
+    background-color: var(--accent-color);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+#yearsExperienceButton:hover {
+    background-color: var(--secondary-color);
+}
+#birthDateAndExperienceButton {
+    width: auto;
+    height: 3rem;
+    margin-top: 5px;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgb(0, 0, 0, .1);
+    background-color: var(--accent-color);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+#birthDateAndExperienceButton:hover {
+    background-color: var(--secondary-color);
+}
+#manageContainer {
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    margin-top: auto;
+}
+#pfpContainer {
+    display: flex;
+}
+
+#submitImage {
+    margin-top: 30px;
+    width: 90%;
+    height: 45px;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgb(0, 0, 0, .1);
+    background-color: var(--accent-color);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+#submitImage:hover {
+    background-color: var(--secondary-color);
+}
+#nameContainer{
+    color: #ffffff;
+    display: flex; 
+    justify-content: space-around;
+    font-size: x-large;
+    font-weight: bold;
+    margin-top: 5px;
+}
+#nameScoreContainer {
+    display: flex;
+    align-items: center;
+}
+#averageScore {
+    margin-left: 10px;
+}
+#profileImage2 {
+    margin: 20px;
+    border-radius: 100%;
+    height: 8rem;
+    width: 8rem;
+}
+

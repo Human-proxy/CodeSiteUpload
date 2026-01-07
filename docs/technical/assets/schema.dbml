@@ -1,0 +1,45 @@
+Table user {
+  id int(11) [pk, increment]
+  email varchar(255) [not null, unique]
+  password varchar(255) [not null]
+  username varchar(255) [not null, unique]
+  avatar varchar(255)
+  expertise varchar(255)
+  experience int(11)
+  birthdate date
+}
+
+Table question {
+  id int(11) [pk, increment]
+  created_at "timestamp DEFAULT CURRENT_TIMESTAMP" [not null, note:'create time']
+  author int(11) [note: 'Links to user ID', not null]
+  title varchar(255) [not null]
+  message text [not null]
+  last_edited_at "timestamp ON UPDATE CURRENT_TIMESTAMP"
+}
+
+Ref: question.author > user.id [cascade: delete]
+
+Table answer {
+    id int(11) [pk, increment]
+    created_at "timestamp default CURRENT_TIMESTAMP" [not null, note:'create time']
+    author int(11) [note: 'Links to user ID', not null]
+    question int(11) [note: 'Links to question ID', not null]
+    message text [not null]
+    last_edited_at "timestamp ON UPDATE CURRENT_TIMESTAMP"
+}
+Table ratings {
+  id int(11) [pk, increment]
+  awnser_id int(11)
+  user_id int(11)
+  author_id int(11)
+  value smallint(6)
+}
+Ref: ratings.awnser_id > answer.id  [cascade: delete]
+Ref: ratings.user_id > user.id  [cascade: delete]
+Ref: ratings.author_id > user.id  [cascade: delete]
+
+Ref: answer.author > user.id [cascade: delete]
+Ref: answer.question > question.id [cascade: delete]
+
+// NOTE: dbml2sql does not seem to support converting cascade settings on references to MySQL syntax

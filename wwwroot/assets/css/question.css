@@ -1,0 +1,101 @@
+@import url("./hva-style/question.css");
+
+#postDiv {
+    display: none;
+}
+
+#postDiv.active {
+    display: block;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+#postQuestion {
+    width: 10em;
+    height: 2.5em;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgb(0, 0, 0, .1);
+    background-color: var(--accent-color);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+#postQuestion:hover {
+    background-color: var(--secondary-color);
+}
+
+.respondButton {
+    width: 100%;
+    height: 45px;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgb(0, 0, 0, .1);
+    background-color: var(--accent-color);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+#respondButton-bottom {
+    margin-bottom: 1em;
+}
+
+.respondButton:hover {
+    background-color: var(--secondary-color);
+}
+
+.respondButton:disabled {
+    background-color: var(--gray);
+    color: white;
+    cursor: not-allowed;
+}
+
+.ck.ck-content:not(.ck-comment__input *) { 
+    height: 10em; overflow-y: auto;
+}
+
+button.manageButton {
+    float: right;
+    border-radius: 5px;
+    background-color: var(--accent-color);
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+i.manageButton {
+    color: white;
+}
+
+.question-item.slim {
+    display: flex;
+}
+.question-item.slim .meta {
+    display: flex;
+    position: absolute;
+}
+
+.meta p {
+    margin-right: 0.5em;
+}
+
+#averageRatingDiv {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+#no-answers-left {
+    margin-bottom: 1em;
+}

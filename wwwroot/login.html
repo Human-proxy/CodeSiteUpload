@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="/assets/css/main.css">
+    <link rel="stylesheet" href="/assets/css/login.css">
+</head>
+<body>
+    <nav class="navbar"></nav>
+    <main>
+<div id="wrapperLogin">
+    <div>
+    <h1>Login</h1>
+    <div id="errorMessage">
+        <p>errorMessage</p>
+        <i class='bx bx-x'></i>
+    </div>
+    <div class="inputContainer">
+        <input id="nameInput" type="email" placeholder="Email" required />
+        <i class='bx bxs-user'></i>
+    </div>
+    <div class="inputContainer">
+        <input id="passwordInput" type="password" placeholder="Wachtwoord" required />
+        <i class='bx bxs-lock-alt'></i>
+    </div>
+    <button id="loginButton">Inloggen!</button>
+    <div id="registerLink">
+        <p>Geen account? <a href="register">registreer</a></p>
+    </div>
+    </div>
+</div>
+</main>
+</body>
+<footer>
+
+</footer>
+<script src="/src/views/login.ts" type="module"></script>
+</html>

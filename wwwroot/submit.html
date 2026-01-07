@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Code Exchange - Vraag</title>
+    <link rel="stylesheet" href="/assets/css/main.css" />
+    <link rel="stylesheet" href="/assets/css/submit.css" />
+</head>
+
+<body>
+    <nav class="navbar"></nav>
+
+    <main class="main-content">
+        <p id="loading">Laden...</p>
+        <div id="postDiv" class="hidden">
+            <div id="errorMessage">
+                <p id="messageText"></p>
+                <i class='bx bx-x'></i>
+            </div>
+            <input id="titleInput" placeholder="title vraag">
+            <!-- <div id="buttons">
+                <button id="tagButton">Tags</button>
+            </div> -->
+            <div id="textContainer">
+                <div id="editor">
+                </div>
+            </div>
+            <button id="postQuestion">Post vraag</button>
+        </div>
+    </main>
+
+    <script src="/src/views/submit.ts" type="module"></script>
+</body>
+
+</html>

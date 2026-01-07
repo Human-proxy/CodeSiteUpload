@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Code Exchange - Register</title>
+
+    <link rel="stylesheet" href="/assets/css/main.css" />
+    <link rel="stylesheet" href="/assets/css/index.css" />
+    <link rel="stylesheet" href="assets\css\register.css">
+</head>
+
+<body>
+    <nav class="navbar"></nav>
+
+    <main class="main-content">
+        <div id="register-view">
+            <form id="register-form">
+                <div id="errorMessage">
+                    <p>errorMessage</p>
+                    <i class='bx bx-x'></i>
+                </div>
+
+                <label for="name">Gebruikersnaam</label>
+                <input type="text" id="username" placeholder="gebruiker" required />
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="gebruiker@hva.nl" required />
+
+                <label for="password">Wachtwoord</label>
+                <input type="password" id="password" placeholder="*******" required />
+
+                <button type="submit" id="register-submit">Register account</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="/src/views/register.ts" type="module"></script>
+</body>
+
+</html>

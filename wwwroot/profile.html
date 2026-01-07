@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Code Exchange - Home</title>
+
+    <link rel="stylesheet" href="/assets/css/main.css" />
+    <link rel="stylesheet" href="/assets/css/profile.css" />
+
+</head>
+
+<body>
+    <nav class="navbar"></nav>
+
+    <main class="main-content" id="home-view">
+        <div id="changePfp">
+            <P id="subtitleAlt">Nieuwe profiel foto</P>
+                <input id="imageInput" type="file" accept="image/*" >
+            <img id ="profileImage2">
+            <button id="submitImage">Submit</button>
+        </div>
+        <div id="overlay"></div>
+        <div id="ProfileContainer">
+            <div id="innerElement">
+                <img id="profileImage">
+                <div id="nameEmailContainer">
+                    <div id="nameScoreContainer">
+                        <p id="userName"></p> <p id="averageScore"></p>
+                    </div>
+                    <p id="email"></p>
+                </div>
+            </div>
+            <div id="bar">
+                <button id="profilePic" class="barButton">Profile foto</button>
+            </div>
+            <div id="nameContainer">
+                <p>Info account</p>
+                <p>Vragen van gebruiker</p>
+            </div>
+            <div id="wrapper">
+                <div id="mainInfoContainer">
+                    <div id="innerMainInfo">
+                        <p id="subtitle">Expertises:</p>
+                        <div id="experticesContainer">
+                        </div>
+                        <div id="dropDownExpertice">
+                            <button id="dropDownButton">Expertice toevoegen</button>
+                            <div id="dropDownExpertices">
+
+                            </div>
+                        </div>
+                        <p id="subtitle">Jaren ervaring:</p>
+                        <div>
+                            <input type="number" id="yearsExperience">
+                        </div>
+                        <p id="subtitle">Geboorte datum:</p>
+                        <div>
+                            <input type="date" id="birthDate">
+                            
+                        </div>
+                        <button id="birthDateAndExperienceButton">Acount info Opslaan</button>
+                        <div id="manageContainer">
+                            <p id="subtitle">Manage account</p>
+                            <button id="deleteUserButton">DeleteAccount</button>
+                        </div>
+                    </div>
+                </div>
+                <div id="questionInfoContainer">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="/src/views/profiel.ts" type="module"></script>
+</body>
+
+</html>

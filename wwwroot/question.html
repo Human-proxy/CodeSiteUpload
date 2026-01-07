@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>Code Exchange - Question</title>
+    <link rel="stylesheet" href="/assets/css/index.css" />
+    <link rel="stylesheet" href="/assets/css/main.css" />
+    <link rel="stylesheet" href="/assets/css/question.css" />
+</head>
+
+<body>
+    <nav class="navbar"></nav>
+
+    <main class="main-content" id="question-view">
+        <div class="question-list">
+            <div class="question-item" id="question">
+                <p id="loading">Laden...</p>
+            </div>
+            <button class="respondButton" id="respondButton-top" disabled="true">Je moet ingelogd zijn om te kunnen reageren</button>
+            <div id="answers">
+                <p id="loading">Laden...</p>
+            </div>
+            <div id="no-answers-left">
+                <i>Er zijn geen verdere antwoorden meer.</i>
+            </div>
+            <button class="respondButton" id="respondButton-bottom" disabled="true">Je moet ingelogd zijn om te kunnen reageren</button>
+                <div id="postDiv">
+                    <div id="textContainer">
+                        <div id="editor">
+                            <p></p>
+                        </div>
+                    </div>
+                    <button id="postQuestion">Antwoord plaatsen</button>
+                </div>
+        </div>
+    </main>
+
+    <script src="/src/views/question.ts" type="module"></script>
+</body>
+
+</html>
